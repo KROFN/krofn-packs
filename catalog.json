@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "packs": [
     {
+      "id": "ntm-space",
+      "name": "KROFN NTM: Space",
+      "description": "Forge 1.7.10 · NTM: Space, Immersive Railroading, AE2, OpenComputers, RTG, Angelica, Plasmo Voice",
+      "latestVersion": "1.0.0",
+      "manifestUrl": "https://raw.githubusercontent.com/KROFN/krofn-packs/main/packs/ntm-space/manifest-v1.0.0.json",
+      "minecraftVersion": "1.7.10",
+      "loader": {
+        "type": "forge",
+        "version": "10.13.4.1614"
+      }
+    },
+    {
       "id": "krofn-test",
       "name": "KROFN Test Pack",
       "description": "Fabric 1.21.1 · тестовый пакет для проверки лаунчера",
