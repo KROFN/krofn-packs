@@ -5,8 +5,8 @@
       "id": "ntm-space",
       "name": "KROFN NTM: Space",
       "description": "Forge 1.7.10 · NTM: Space, Immersive Railroading, AE2, OpenComputers, RTG, Angelica, Plasmo Voice",
-      "latestVersion": "1.0.3",
-      "manifestUrl": "https://raw.githubusercontent.com/KROFN/krofn-packs/main/packs/ntm-space/manifest-v1.0.3.json",
+      "latestVersion": "1.0.4",
+      "manifestUrl": "https://raw.githubusercontent.com/KROFN/krofn-packs/main/packs/ntm-space/manifest-v1.0.4.json",
       "minecraftVersion": "1.7.10",
       "loader": {
         "type": "forge",
