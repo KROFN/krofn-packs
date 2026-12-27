@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 2,
+  "pack": {
+    "id": "ntm-space",
+    "name": "KROFN NTM: Space",
+    "version": "1.0.3",
+    "minecraftVersion": "1.7.10",
+    "loader": {
+      "type": "forge",
+      "version": "10.13.4.1614"
+    },
+    "javaMajor": 8,
+    "recommendedRamMb": 6144
+  },
+  "files": [
+    {
+      "path": "mods/+unimixins-all-1.7.10-0.3.2.jar",
+      "sha512": "ae107af0c1069f26496f49f78bad2cba9b57d9ff20298a0929479a4d770c38c690d78ad397b3b8910df39ace568102597a458877d0e7d4122bf5f810b776875e",
+      "sizeBytes": 5520080,
+      "url": "https://github.com/LegacyModdingMC/UniMixins/releases/download/0.3.2/+unimixins-all-1.7.10-0.3.2.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/ae2fc-1.6.4-gtnh.jar",
+      "sha512": "7ef3f6be4b718765a25dd898dd0207caa1eeaa95cb8be071f525e5d197936d6f7d0ca4a9ed77fa5d1537103b35b49484e7bb185b58950eab2c65abad80e87938",
+      "sizeBytes": 851810,
+      "url": "https://github.com/GTNewHorizons/AE2FluidCraft-Rework/releases/download/1.6.4-gtnh/ae2fc-1.6.4-gtnh.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/ae2stuff-0.10.20-GTNH.jar",
+      "sha512": "9a10f5cc1c05f0733c189005c901568a6ac860e5874a0f85caea4f21fd0ce5af396dbf618903edebc6fa15ce147cc8fd5a19ff243ddd55abc54f2aa9ea37f2e3",
+      "sizeBytes": 671643,
+      "url": "https://github.com/GTNH-Museum/ae2stuff/releases/download/0.10.20-GTNH/ae2stuff-0.10.20-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/angelica-2.2.61.jar",
+      "sha512": "0f9e089fd1c3ea48770a618b27fbe184f101dadc26f5bf563ef1d5df851c965807809801c45d3c844052df3f72706d6044aefc82743ef1fd0effc89069885097",
+      "sizeBytes": 14355378,
+      "url": "https://github.com/GTNewHorizons/Angelica/releases/download/2.2.61/angelica-2.2.61.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/AppleCore-3.4.0.jar",
+      "sha512": "a18e93217c37049aa3abceaaff9f27390da7da0f04912124471585f7cc7be652e6135e94606b60fe229b46b18bfec8683dd70ccb1d9be06cf1ef37cd43aa598b",
+      "sizeBytes": 100716,
+      "url": "https://github.com/GTNewHorizons/AppleCore/releases/download/3.4.0/AppleCore-3.4.0.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/appliedenergistics2-rv3-beta-1109-GTNH.jar",
+      "sha512": "af3f85aff0165f8190c59a3a8c996b96f2359571807f975bd0c9ad8c4a32d1d7f4809d0d3e79f8b72f72ed8f4fb21022cbf3efbae24208f61cb4316ca64dea31",
+      "sizeBytes": 5118129,
+      "url": "https://github.com/GTNewHorizons/Applied-Energistics-2-Unofficial/releases/download/rv3-beta-1109-GTNH/appliedenergistics2-rv3-beta-1109-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/ArchitectureCraft-1.13.1.jar",
+      "sha512": "ea7801219dce1d1bb13df5c88252b23fca0552ac3af558dc719cb8d5f0fdbb2364def9513816ada0a4c9582514a62f67b2fb02b557396da95a216f8c8b80b5fc",
+      "sizeBytes": 710752,
+      "url": "https://github.com/GTNewHorizons/ArchitectureCraft/releases/download/1.13.1/ArchitectureCraft-1.13.1.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/backhand-1.9.2.jar",
+      "sha512": "eed94703ccd8e308dea7867d3f29965e1c7dc1a8390e4cdd23aa0928a769359d08f1ccc69bb49468893ca6f0ba551bb5ee24a4a57eb5cf354372a8b32bdfbfff",
+      "sizeBytes": 156850,
+      "url": "https://github.com/GTNewHorizons/Backhand/releases/download/1.9.2/backhand-1.9.2.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/bdlib-1.12.0-GTNH.jar",
+      "sha512": "03bafd3ebf6e28ab25997cba69fe60dde602d33fd97ffedc92009694d12cf849a4f2b7f2780ee01d1d80a9efb67bb491195612608fc66047864a46f36bbc16cf",
+      "sizeBytes": 1537671,
+      "url": "https://github.com/GTNewHorizons/bdlib/releases/download/1.12.0-GTNH/bdlib-1.12.0-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/BetterBuildersWands-0.14.1-GTNH.jar",
+      "sha512": "95f67cfaebca83bd6979eb21aa0c5e2a40ced8a8fbdf534dbe957826127ed859978a850b2fdf0c171cae7579859a12a3485e2fcbce4e29c369eba5d03e3c3d7b",
+      "sizeBytes": 79940,
+      "url": "https://github.com/GTNewHorizons/BetterBuildersWands/releases/download/0.14.1-GTNH/BetterBuildersWands-0.14.1-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/bettercrashes-1.5.0-GTNH.jar",
+      "sha512": "a6649bbc902e16ba8a56b4d4a717b524c0dfc8fa23b41c2e0078228d71a178cab0bea9114b889b27229cbe4308963d9c7df8456f487dfd66677b95c2638419e3",
+      "sizeBytes": 42596,
+      "url": "https://github.com/GTNewHorizons/BetterCrashes/releases/download/1.5.0-GTNH/bettercrashes-1.5.0-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/betterp2p-1.5.0.jar",
+      "sha512": "8fdc8580a74b1965276c3c132108facb87da464f022ea6fb1cdbac90fd9d34e7e476500b96fc3bae1273009eaac2493befecd6302e3b1debe6b79b6124a32553",
+      "sizeBytes": 238074,
+      "url": "https://github.com/GTNewHorizons/BetterP2P/releases/download/1.5.0/betterp2p-1.5.0.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/bogosorter-1.4.2-GTNH.jar",
+      "sha512": "5da433d996ab5bf601745baa1879e7d2681a13b41dc262930ff3a59ddad9895c5e6a0ee7c9f64811d9b35bf27fc0862911e967f5d573e4d4541b0843baae51be",
+      "sizeBytes": 485706,
+      "url": "https://github.com/GTNewHorizons/InventoryBogoSorter/releases/download/1.4.2-GTNH/bogosorter-1.4.2-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/CarpentersBlocks-3.8.0-GTNH.jar",
+      "sha512": "beb8bd6a97a4ac2d630000581b5f8c0d8301028c9e7e605056499b0c774476d1da9d627304beebf5626a53fab85d2329c1d24d1df5dea016047eb46db13ae509",
+      "sizeBytes": 504734,
+      "url": "https://github.com/GTNewHorizons/CarpentersBlocks/releases/download/3.8.0-GTNH/CarpentersBlocks-3.8.0-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/chisel-2.18.7-GTNH.jar",
+      "sha512": "93b956a072363494446be245a96144382c5a131dd2cb9fe3f7fda95492e3b44cd7973535da93cd7eb37aa99d881269236a607306815b746d6f12fa1e0919ad59",
+      "sizeBytes": 8115498,
+      "url": "https://github.com/GTNewHorizons/Chisel/releases/download/2.18.7-GTNH/chisel-2.18.7-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/CodeChickenCore-1.5.3.jar",
+      "sha512": "f51d156f3f3cce2f57c7d0c29fd2614d8a70a66898522d0670993fae8f73eb38276a37594c5059b12d9f01a38bd543d1aabfa982b7e9a97060c437f2384d492e",
+      "sizeBytes": 454500,
+      "url": "https://github.com/GTNewHorizons/CodeChickenCore/releases/download/1.5.3/CodeChickenCore-1.5.3.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/CodeChickenLib-1.3.0.jar",
+      "sha512": "ed2e1cfa87eb064dd4bfc86a2dd8266768683d408534aa7f36dc72026d29c743a471ac7142b8d734fdf1092343dd1f9496318b3a2e7478bc8b5e2a7a83acc7da",
+      "sizeBytes": 319472,
+      "url": "https://github.com/GTNH-Museum/CodeChickenLib/releases/download/1.3.0/CodeChickenLib-1.3.0.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/craftingtweaks-1.1.0.jar",
+      "sha512": "c5cba6bbac5b0aa9869c675126cda052f4c99cd8676d3804c9fe237719e3cf34f29f7824567fdbc3c4e5a2d04b422c8c628bdfcef05f115cd9b0636e5b15836c",
+      "sizeBytes": 94035,
+      "url": "https://github.com/GTNewHorizons/GregoryTweaksForCrafting/releases/download/1.1.0/craftingtweaks-1.1.0.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/duradisplay-1.5.0.jar",
+      "sha512": "3f259c84f5de892e317d9169041aa3d613baff9a7f991a0d92e7680697aa294dda365d0a0f798fc8b3cd08a7f79061905d814f1ea2f835bf8c506886e5242d0d",
+      "sizeBytes": 65876,
+      "url": "https://github.com/GTNewHorizons/DuraDisplay/releases/download/1.5.0/duradisplay-1.5.0.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/esm-legacy-1.7.10-1.1.1.jar",
+      "sha512": "f1720b316c7db1094f6e5bbf343c3d3a8234baa909874a557127b71155fa3f3b7b0bb8b869656c824bce3f2cac681754b39f5d28a69ac112d6e663fe6a830094",
+      "sizeBytes": 399795,
+      "url": "https://github.com/Lyfts/ExtremeSoundMuffler-Legacy/releases/download/1.1.1/esm-legacy-1.7.10-1.1.1.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/etfuturum-2.6.2.jar",
+      "sha512": "e877bdbce278c9cbc0d2a93b4b921b28649b6cd8ff9fc4a8a77328793af38cd7a25f2286f4f55c6b67c13f19924c2fa98fdbe6e140de579c5b55a019271bbd03",
+      "sizeBytes": 4840213,
+      "url": "https://cdn.modrinth.com/data/o56psTwz/versions/u63ixvSd/etfuturum-2.6.2.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/findit-1.5.1.jar",
+      "sha512": "0334914a1b11cee1821a8449d3a770f12416a9d568da631f1240ef91378cc7e24444ca394046c821a960eae0df85597c07a39c7b605cae476c6a3162931b728f",
+      "sizeBytes": 68428,
+      "url": "https://github.com/GTNewHorizons/FindIt/releases/download/1.5.1/findit-1.5.1.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/FloodLights-1.6.0.jar",
+      "sha512": "3294c02738ac5cb317f5956320f26702bbc0829d06104bed82093ed5b91bd43a57e8045054b5d1518cc60913dabd4b74614fcf04c4a6778c49c4a792830544f8",
+      "sizeBytes": 175859,
+      "url": "https://github.com/GTNewHorizons/FloodLights/releases/download/1.6.0/FloodLights-1.6.0.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/forgelin-2.2.0-GTNH.jar",
+      "sha512": "9292a8a92d206c52a4ef8c043a409561f4ff87280f275bbd97b0675875988e7e5dab70a225ff1021677184df3c18ae2a0fa230ef517cc8fc5072ee517268e779",
+      "sizeBytes": 7587366,
+      "url": "https://github.com/GTNewHorizons/Forgelin/releases/download/2.2.0-GTNH/forgelin-2.2.0-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/gtnhlib-0.12.26.jar",
+      "sha512": "e10cb542a9098606a6d880f9b44aa12d3cc1404faed3dccd5aa9e47c476a9a8efa769c105b5379c9864c4bff0299ee41d8688bf7ff26b113ac2314ce016fab94",
+      "sizeBytes": 1582064,
+      "url": "https://github.com/GTNewHorizons/GTNHLib/releases/download/0.12.26/gtnhlib-0.12.26.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/HBM-NTM-.1.0.27_X5911_H261.jar",
+      "sha512": "8afa5a7122dad5206697960b6349e14c378200577d523d0396071d107b132e972eecc8bbf4573aaf7b052e2ad10d413961006b7f2de40e55458979db6c2a487c",
+      "sizeBytes": 105303154,
+      "url": "https://github.com/JameH2/Hbm-s-Nuclear-Tech-GIT/releases/download/nineeleven/HBM-NTM-.1.0.27_X5911_H261.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/hodgepodge-2.8.34.jar",
+      "sha512": "d904a0fd68004cfa7cd0f05a885a21491dd1c875485867341d193b7b3f24f058777a9b084b843418f5020d6a9e30289a29ffa7640d4bdf204cebe5cec4b8a06e",
+      "sizeBytes": 1390608,
+      "url": "https://github.com/GTNewHorizons/Hodgepodge/releases/download/2.8.34/hodgepodge-2.8.34.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/ImmersiveRailroading-1.7.10-forge-1.11.0.jar",
+      "sha512": "14d418f02dc48961dba35b9b6ee5ff62f6262d8e155ff2efbd1b710f88984c3bbdd22d4183d345dff7ad78969353fa5c12bee69c26687e681c9a78a678b84552",
+      "sizeBytes": 107481340,
+      "url": "https://cdn.modrinth.com/data/PVCiYbMM/versions/uItQLbi1/ImmersiveRailroading-1.7.10-forge-1.11.0.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/IronChest-6.2.0.jar",
+      "sha512": "eb0d57833df724f6895110faa23c7fcda2cc4c3661f347ebe88edd49e97dea6bd1a07fe0e59129f91ea57fa7bca4c871576a5fdeb18d01ac6206d2e09b802607",
+      "sizeBytes": 186775,
+      "url": "https://github.com/GTNewHorizons/ironchest/releases/download/6.2.0/IronChest-6.2.0.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/modularui2-2.4.9-1.7.10.jar",
+      "sha512": "94482559bd455a8c6cdf5c61581869639161ee16bab604075f59a9c4b1a4d6d1e5ec91d10129001d8cdf4a09dfe7d7a8372d5f01d86ce8d4a256c817fe6a5fc7",
+      "sizeBytes": 1633426,
+      "url": "https://github.com/GTNewHorizons/ModularUI2/releases/download/2.4.9-1.7.10/modularui2-2.4.9-1.7.10.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/MouseTweaks-2.6.0-GTNH.jar",
+      "sha512": "a33a0adf814e1141c713a5c0115c1705d0e61f5842fa115ed0cf2e6e8927f334cf79f9692df1eaa539cf7467fd7e5bd62ff8d9db8ac54a820caec6a786e3ffa0",
+      "sizeBytes": 49713,
+      "url": "https://github.com/GTNewHorizons/MouseTweaks/releases/download/2.6.0-GTNH/MouseTweaks-2.6.0-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/NotEnoughEnergistics-1.8.0.jar",
+      "sha512": "f5af10558d7ec19790db70ce834e8600591082ff21aa57bea9da65dfe4e348791bb3107b6854d34b9d38ac88c834fb2c75226ffe33e523beda250c1ee36772ae",
+      "sizeBytes": 301052,
+      "url": "https://github.com/GTNewHorizons/NotEnoughEnergistics/releases/download/1.8.0/NotEnoughEnergistics-1.8.0.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/NotEnoughItems-2.9.38-GTNH.jar",
+      "sha512": "18e67095e4bdca5c5a7bc8ae8c8559e4af21bb89a065124420ae59ce67dad03a455e42ff39b3a376bb71fe20e5524ae5969cae019e8b2c1df95e1d202a859c03",
+      "sizeBytes": 1907643,
+      "url": "https://github.com/GTNewHorizons/NotEnoughItems/releases/download/2.9.38-GTNH/NotEnoughItems-2.9.38-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/ntmfluidconverters-1.5.jar",
+      "sha512": "ba630a575e47198456542f19ae7c549d5d678627ba85a2acc4256d454b395d4207d4f17c93ade389e6098a660af58a372e95aa40d94e58c9288a164878a9e507",
+      "sizeBytes": 178676,
+      "url": "https://github.com/Justus0405/NTM-Fluid-Converters/releases/download/Release-1.5.0/ntmfluidconverters-1.5.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/OpenComputers-1.13.9-GTNH.jar",
+      "sha512": "086c185996c8a6596d306a3889bd2c5a0c99e650feffd6a1af644ccd141888d1ddc94e9421feaa0c3686f998fa77f1318443c6e7a3e49fff1c3987f4547ebd27",
+      "sizeBytes": 17195846,
+      "url": "https://github.com/GTNewHorizons/OpenComputers/releases/download/1.13.9-GTNH/OpenComputers-1.13.9-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/plasmovoice-forge-1.7.10-0.5.0.jar",
+      "sha512": "9bb7aa96a91632ff4d78a00756e561cbf643655cdfad695a267e9a05f6839669c960109a8f1ca4baed2ace26dc7678d98bf2f57dd67a4175d4feb6e70d45459b",
+      "sizeBytes": 8904779,
+      "url": "https://github.com/DayleSacoto/plasmo-voice/releases/download/legacy-0.5.0/plasmovoice-forge-1.7.10-0.5.0.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/rawinput-1.7.10-v1.4.2.jar",
+      "url": "https://cdn.modrinth.com/data/gXiGm15w/versions/9ncrVWxl/rawinput-1.7.10-v1.4.2.jar",
+      "sizeBytes": 8554,
+      "sha512": "144051f0ddcadb51f68ce0bdf9c4341bac84ffe1f2694c36d882fe7c41d29cd149b1820a116b1d4bcb62fe8246db9d0281794f9528fef160d8161dc289ec455e",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/RTG-1.7.10-1.1.1.7.jar",
+      "sha512": "57eb9e41addfc33712fd62e68d0c3ed8cea5440916df5df52fcd20cf1cbf818282cc60f21ea2f0d0744fbccdd89cc692528579df12241f2f6b83f6d082ed1d40",
+      "sizeBytes": 2444070,
+      "url": "https://github.com/whichonespink44/Realistic-Terrain-Generation/releases/download/1.7.10-1.1.1.7/RTG-1.7.10-1.1.1.7.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/ServerUtilities-2.5.14.jar",
+      "sha512": "3c9cb7a871fccdb075935d4ff443c8fb8b1cb257e40127041f904c0913400405ba87ccfef77aa20d347da9f306fc672f56b3b98c99747a4a5d9e555dbb75ce43",
+      "sizeBytes": 2117441,
+      "url": "https://github.com/GTNewHorizons/ServerUtilities/releases/download/2.5.14/ServerUtilities-2.5.14.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/sparkNH-1.0.6.jar",
+      "sha512": "d0f9836618386dd16531542c862a69ff108e5a71994b9a5e96805eee7375dd4b44f5a0a4ff4e3aed3ff8f44b88e77d77db05dd9e04b10fda9564e8f54b1a87df",
+      "sizeBytes": 5413550,
+      "url": "https://github.com/GTNewHorizons/sparkNH/releases/download/1.0.6/sparkNH-1.0.6.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/StorageDrawers-2.3.0-GTNH.jar",
+      "sha512": "0430f52c92978f267b61d38f8fbbc8f66d8385cf029c2ad5ca335c624c66efc2882be4168cc754559637e56f0d5ea557de3b4a5a16164b21646dcb7f79e3cb2c",
+      "sizeBytes": 1277478,
+      "url": "https://github.com/GTNewHorizons/StorageDrawers/releases/download/2.3.0-GTNH/StorageDrawers-2.3.0-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/tomsstorage-0.2.6.jar",
+      "sha512": "0d0ce290b90f473cacec2f8a719a42e13cc68bfa651e41a69881aceb1031214d2dc43250a7b8787bebdd06e88e0c2573065431f40e88a8948f7a4a55284ce35d",
+      "sizeBytes": 283281,
+      "url": "https://github.com/liansishen/TomsStorageNH/releases/download/0.2.6/tomsstorage-0.2.6.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/TrackAPI-1.7.10-forge-1.3.jar",
+      "sha512": "ddef7be5c1a48efd9352eca5c7e508006d281d82db50639e7ce735a23a31f18ce176216285fbce641f8aeaba37679df84a3b6f5a24f296ad2e176abe7f2e05dc",
+      "sizeBytes": 9893,
+      "url": "https://cdn.modrinth.com/data/JMOE5Khs/versions/3BrKHDzH/TrackAPI-1.7.10-forge-1.3.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/UniversalModCore-1.7.10-forge-1.3.2.jar",
+      "sha512": "cb0a4a74013a176688af8e321d05cc6b686e01b41455259c3550e67178d76f6c568b34b1bdd1d0842f06ec34a33aedd71cd285ec46d61b8494e51bad93da42bf",
+      "sizeBytes": 1596770,
+      "url": "https://cdn.modrinth.com/data/SrlfFSm8/versions/1OxN6PoI/UniversalModCore-1.7.10-forge-1.3.2.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/Waila-1.20.4.jar",
+      "sha512": "3d94093b83ccbb7461293f3260986523d85f37e5505c42c1d1ae75ade8f108602c2e4cfff6915680109d2b93b7a353c0fb75ca3964799c90f382cd67fc0fc378",
+      "sizeBytes": 559079,
+      "url": "https://github.com/GTNewHorizons/waila/releases/download/1.20.4/Waila-1.20.4.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/WailaHarvestability-1.4.0-GTNH.jar",
+      "sha512": "cdf9f4ecd1b167690a7026f9136fe9fe5bd1cfe4b47c65a9ef1490295c31fcd0986a450bc8900c607dd0216cb9ccb8250a1e5d4a3a740741ec58d481e62a8ff4",
+      "sizeBytes": 30515,
+      "url": "https://github.com/GTNewHorizons/WailaHarvestability/releases/download/1.4.0-GTNH/WailaHarvestability-1.4.0-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/WirelessCraftingTerminal-1.13.1.jar",
+      "sha512": "bd14840217c7dcd4dd42d2f16a3acbda5f5d58d31919b3992ed3e431745aa4c9bfec501b0abcbecd81ba26b3452b104804ea811c73ee3328ee2f52a8d4986c7b",
+      "sizeBytes": 247173,
+      "url": "https://github.com/GTNewHorizons/WirelessCraftingTerminal/releases/download/1.13.1/WirelessCraftingTerminal-1.13.1.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "mods/Ztones-2.3.4-GTNH.jar",
+      "sha512": "8d6b9012a13c0c3c8de7e9862a1c9acaa42951e3c9909e85bda799a015f224b417eb04e76232115bb3b548911abf0248884b725d810758e9056fa0297dc1284a",
+      "sizeBytes": 500035,
+      "url": "https://github.com/GTNewHorizons/Ztones-Unofficial/releases/download/2.3.4-GTNH/Ztones-2.3.4-GTNH.jar",
+      "policy": "enforce"
+    },
+    {
+      "path": "config/bogosorter.cfg",
+      "url": "https://raw.githubusercontent.com/KROFN/krofn-packs/main/packs/ntm-space/config/bogosorter.cfg",
+      "sizeBytes": 10199,
+      "sha512": "0108e088071dac397a8a622859cc915cd9c7570af3a90c30a3c8d1370cb9ce5cb68f38cfd234ba228182018f260cab32f54c95cdc45e83a025dd3ede1bc60430",
+      "policy": "enforce"
+    },
+    {
+      "path": "config/etfuturum/modcompat.cfg",
+      "sha512": "58323ea639002ec04fb8add94bb7a2f32e5f623633d1a5d2d9375e9e86da8a5f79570df10d33e382e0b28db2cce6455f0057f4d2f40dbbfcc41ff34ab47053bf",
+      "sizeBytes": 3328,
+      "url": "https://raw.githubusercontent.com/KROFN/krofn-packs/main/packs/ntm-space/config/etfuturum/modcompat.cfg",
+      "policy": "seed-if-missing"
+    },
+    {
+      "path": "config/immersiverailroading.cfg",
+      "sha512": "d307585331ad5a70b4d597a6af6d095870df3da31eec94d1ed6d1cfe54fa47adbdd79f1057056cb179c64eae8ac16814bf49a71e77245ac80fc2532c79233678",
+      "sizeBytes": 8372,
+      "url": "https://raw.githubusercontent.com/KROFN/krofn-packs/main/packs/ntm-space/config/immersiverailroading.cfg",
+      "policy": "seed-if-missing"
+    }
+  ]
+}
